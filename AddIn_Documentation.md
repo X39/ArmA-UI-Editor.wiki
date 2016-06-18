@@ -149,6 +149,7 @@ following bindings are available:
  
  _requires_: single number
 __File Template__
+
     <Border
           xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
           xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
