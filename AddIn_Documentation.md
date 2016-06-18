@@ -1,8 +1,8 @@
 _Table of Content_
 * [File types](#File types)
- * [info.xml](#infoxaml)
- * [config.class](#configxaml)
- * [properties.xml](#propertiesxaml)
+ * [info.xml](#infoxml)
+ * [config.class](#configclass)
+ * [properties.xml](#propertiesxml)
  * [style.xaml](#syylexaml)
  * [xamlRepresentation.xaml](#xamlRepresentationxaml)
 
