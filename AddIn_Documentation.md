@@ -62,6 +62,7 @@ Example:
 Simple XML file defining the different properties available for this UI-Element
 
 __Structure__
+
     <root>
       <groups>
         <!-- <group name="displayName"> representation of a single property group, name argument will be displayed as title -->
