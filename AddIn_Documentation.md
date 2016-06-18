@@ -88,7 +88,6 @@ __Structure__
                     field represents an array.
                     type subnode can contain following values: NUMBER, STRING, BOOLEAN
                     count subnode should contain the expected ammount of elements.
-                    
                 - <listbox>
                     <items>
                       <item display="displayname" value="stringvalue"/>
