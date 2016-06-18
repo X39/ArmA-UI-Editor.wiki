@@ -148,6 +148,7 @@ following bindings are available:
  _returns_: System.Windows.Thickness
  
  _requires_: single number
+
 __File Template__
 
     <Border
