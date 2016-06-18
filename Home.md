@@ -2,7 +2,7 @@ Welcome to the ArmAUIEditor wiki
 
 Please choose a Topic
 
-* [The Editor]
+* The Editor
  * [Hotkeys](#hotkeys)
  * [The different Windows](#the-different-windows)
 * [AddIns](#addins)
